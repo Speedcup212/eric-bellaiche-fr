@@ -246,7 +246,7 @@ export default function CityPage({ cityData }: CityPageProps) {
                   J'opère en architecture ouverte, avec plus de 100 partenaires, afin de garantir :
                 </p>
                 <ul className="list-disc ml-6 space-y-1">
-                  <li>un conseil indépendant</li>
+                  <li>un conseil en investissements financiers sur une base non indépendante</li>
                   <li>aucune pression commerciale</li>
                   <li>des solutions réellement adaptées</li>
                   <li>une transparence totale</li>
@@ -520,6 +520,11 @@ export default function CityPage({ cityData }: CityPageProps) {
       </section>
 
       {/* Footer */}
+      {cityData.slug === 'conseil-investissement-grenoble' && (
+        <nav aria-label="Conseil en Isère" className="p-6 text-center">
+          <a className="underline" href="/conseil-investissement-grenoble">Gestion de patrimoine à Grenoble et en Isère</a>
+        </nav>
+      )}
       <footer className="bg-[#0F2B46] text-slate-300 py-12 pb-24 md:pb-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-3 gap-8">

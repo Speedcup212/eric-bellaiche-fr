@@ -17,8 +17,8 @@ export const cities: Record<string, CityData> = {
     adTitle1: 'Conseil Patrimoine Grenoble',
     adTitle2: 'Bilan Offert (100% Visio)',
     adTitle3: 'Éric Bellaiche (30 ans Exp.)',
-    adDescription: 'Votre expert dédié pour Grenoble et agglo. Bilan 30min offert (SCPI, Fiscalité). Conseil 100% indépendant et en visio.',
-    metaDescription: 'Conseil en investissement et gestion de patrimoine à Grenoble. Bilan personnalisé offert de 30min en visio avec Eric Bellaiche, expert indépendant (30 ans d\'expérience).',
+    adDescription: 'Votre expert dédié pour Grenoble et agglo. Bilan 30min offert (SCPI, Fiscalité). Conseil en visioconférence.',
+    metaDescription: 'Conseil en investissement et gestion de patrimoine à Grenoble. Bilan personnalisé offert de 30min en visio avec Eric Bellaiche, conseiller en gestion de patrimoine (30 ans d\'expérience).',
   },
   montrouge: {
     slug: 'conseil-investissement-montrouge',
