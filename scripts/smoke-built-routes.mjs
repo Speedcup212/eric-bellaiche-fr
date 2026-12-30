@@ -1,9 +1,16 @@
 import { spawn } from 'node:child_process';
 
+const localGuides = [
+  "/conseil-investissement-grenoble",
+  "/gestion-de-patrimoine-gresivaudan",
+  "/gestion-de-patrimoine-meylan-montbonnot",
+  "/gestion-de-patrimoine-voiron"
+];
+
 const routes = [
   '/',
   '/articles',
-  '/conseil-investissement-grenoble',
+  ...localGuides,
   '/espace-client/connexion',
   '/espace-client/invitation',
   '/espace-client',
@@ -44,6 +51,9 @@ try {
     try {
       const response = await fetch(`http://${host}:${port}${route}`, { redirect: 'manual' });
       const body = await response.text();
+      if (localGuides.includes(route) && (!body.includes('<h1>') || !body.includes(`href="https://eric-bellaiche.fr${route}"`))) {
+        failures.push(`${route}: guide heading or canonical URL missing`);
+      }
       if (response.status !== 200 || !body.includes('id="root"')) failures.push(`${route}: HTTP ${response.status} / root missing`);
     } catch (error) {
       failures.push(`${route}: ${error instanceof Error ? error.message : String(error)}`);

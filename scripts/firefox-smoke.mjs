@@ -29,6 +29,10 @@ const viewports = [
   ['desktop', { width: 1440, height: 900 }],
 ];
 const checks = [
+  ['/conseil-investissement-grenoble', 'Conseiller en gestion de patrimoine à Grenoble'],
+  ['/gestion-de-patrimoine-meylan-montbonnot', 'Placements financiers à Meylan et Montbonnot'],
+  ['/gestion-de-patrimoine-voiron', 'Comment placer le produit d’une vente à Voiron ou Coublevie'],
+  ['/gestion-de-patrimoine-gresivaudan', 'Investissement locatif et fiscalité dans le Grésivaudan'],
   ['/', null],
   ['/articles', null],
   ['/espace-client/connexion', 'Reprendre mon dossier'],
