@@ -32,7 +32,7 @@ jobs:
           fi
 
   quality:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -89,7 +89,7 @@ jobs:
         run: npm run test:routes
       - name: Install Firefox smoke runner
         run: |
-          npm install --no-save playwright@1.55.0
+          npm install --no-save playwright@1.66.1
           npx playwright install --with-deps firefox
       - name: Firefox portal smoke test
         run: node scripts/firefox-smoke.mjs
